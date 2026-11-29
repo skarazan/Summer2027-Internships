@@ -1235,7 +1235,7 @@
     "season": "Winter"
   },
   {
-    "date_updated": 1795572346,
+    "date_updated": 1795637957,
     "url": "https://go.vansh.nyc/1IM",
     "locations": [
       "Ottawa, Canada",
@@ -1243,12 +1243,30 @@
       "Canada"
     ],
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "company_name": "Kinaxis",
     "title": "Data Foundations Intern, Data & Analytics",
     "source": "vanshb03",
     "id": "726accb4-a8c0-4eb9-be7d-ff29601d1342",
     "date_posted": 1795478400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter"
+  },
+  {
+    "date_updated": 1795972146,
+    "url": "https://go.vansh.nyc/1M8",
+    "locations": [
+      "Remote",
+      "Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Wyvern",
+    "title": "Data Science Intern",
+    "source": "vanshb03",
+    "id": "106cd4a6-03be-43d8-b43f-48655a7c5711",
+    "date_posted": 1795713816,
     "company_url": "",
     "is_visible": true,
     "season": "Winter"
