@@ -888,14 +888,14 @@
     "is_visible": true
   },
   {
-    "date_updated": 1792917865,
+    "date_updated": 1796944264,
     "url": "https://go.vansh.nyc/BF",
     "locations": [
       "San Francisco, CA",
       "New York, NY"
     ],
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "company_name": "Notion",
     "title": "Software Engineer Intern, Mobile",
     "season": "Winter",
@@ -945,14 +945,14 @@
     "season": "Winter"
   },
   {
-    "date_updated": 1793013650,
+    "date_updated": 1796076831,
     "url": "https://go.vansh.nyc/CZ",
     "locations": [
       "Remote",
       "United States"
     ],
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "company_name": "Manhattan Associates",
     "title": "A.I. Developer Co-op",
     "source": "vanshb03",
@@ -981,14 +981,14 @@
     "season": "Winter"
   },
   {
-    "date_updated": 1793015500,
+    "date_updated": 1796683228,
     "url": "https://go.vansh.nyc/Fw",
     "locations": [
       "New York, NY",
       "Denver, CO"
     ],
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "company_name": "Judi Health",
     "title": "Data Engineer Intern",
     "source": "vanshb03",
@@ -999,13 +999,13 @@
     "season": "Fall"
   },
   {
-    "date_updated": 1793315160,
+    "date_updated": 1796136314,
     "url": "https://go.vansh.nyc/108",
     "locations": [
       "New York, NY"
     ],
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "company_name": "Genius AI",
     "title": "Software Engineer Intern",
     "source": "vanshb03",
@@ -1165,13 +1165,13 @@
     "season": "Winter"
   },
   {
-    "date_updated": 1794157597,
+    "date_updated": 1796740758,
     "url": "https://go.vansh.nyc/1mY",
     "locations": [
       "New York, NY"
     ],
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "company_name": "ACLU Kentucky",
     "title": "Undergraduate Software Engineer Intern, Technology and Analytics (Educate Pod)",
     "source": "vanshb03",
@@ -1182,14 +1182,14 @@
     "season": "Winter"
   },
   {
-    "date_updated": 1794267387,
+    "date_updated": 1796929823,
     "url": "https://go.vansh.nyc/1po",
     "locations": [
       "Remote",
       "United States"
     ],
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "company_name": "Tonic",
     "title": "Forward Deployed Engineer Co-op, Data De-Identification",
     "source": "vanshb03",
@@ -1254,19 +1254,55 @@
     "season": "Winter"
   },
   {
-    "date_updated": 1795972146,
+    "date_updated": 1796159909,
     "url": "https://go.vansh.nyc/1M8",
     "locations": [
       "Remote",
       "Canada"
     ],
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "company_name": "Wyvern",
     "title": "Data Science Intern",
     "source": "vanshb03",
     "id": "106cd4a6-03be-43d8-b43f-48655a7c5711",
     "date_posted": 1795713816,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter"
+  },
+  {
+    "date_updated": 1796987450,
+    "url": "https://go.vansh.nyc/1Y0",
+    "locations": [
+      "Remote",
+      "Canada",
+      "Toronto, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "VITALL",
+    "title": "Software QA Intern",
+    "source": "vanshb03",
+    "id": "26307248-c09c-41b3-831d-9e9fbfcb9abc",
+    "date_posted": 1796877128,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter"
+  },
+  {
+    "date_updated": 1797021431,
+    "url": "https://go.vansh.nyc/1Yp",
+    "locations": [
+      "New York, NY"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Eulerity",
+    "title": "Web Development Engineer Intern",
+    "source": "vanshb03",
+    "id": "ab4cae61-656b-43af-a0f4-aaf560c94568",
+    "date_posted": 1797018911,
     "company_url": "",
     "is_visible": true,
     "season": "Winter"
