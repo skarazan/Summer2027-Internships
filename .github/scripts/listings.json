@@ -1359,5 +1359,39 @@
     "company_url": "",
     "is_visible": true,
     "season": "Winter"
+  },
+  {
+    "date_updated": 1797633757,
+    "url": "https://go.vansh.nyc/25m",
+    "locations": [
+      "New York, NY"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Eulerity",
+    "title": "AI-First Product Manager Intern",
+    "source": "vanshb03",
+    "id": "7a516b12-bcc4-4a6b-ba8f-d603a2f0e997",
+    "date_posted": 1797552000,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter"
+  },
+  {
+    "date_updated": 1797636910,
+    "url": "https://go.vansh.nyc/25q",
+    "locations": [
+      "New York, NY"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Eulerity",
+    "title": "Forward Deployed Engineer Intern",
+    "source": "vanshb03",
+    "id": "14c45e45-5112-45ac-b432-9b38c25d9909",
+    "date_posted": 1797552000,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter"
   }
 ]
